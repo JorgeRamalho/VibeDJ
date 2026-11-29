@@ -31,5 +31,5 @@ Fotos e Imagens Vídeos Layout Website Style
 ... npm install npm run dev
 
 📄
-💿 ## Autor: Jorge R. Barbosa 💼 LinkedIn: https://www.linkedin.com/in/jorge-r-barbosa-aabb0417b/ 
+💿 ## Autor: Jorge R. Barbosa 💼 LinkedIn: https://www.linkedin.com/in/jorge-ramalho-barbosa-aabb0417b/ 
 👾 GitHub: https://github.com/JorgeRamalho ☎️ Contato: 41 99143-4153
